@@ -1,10 +1,10 @@
 {
   "schema_version": "1.0",
-  "total": 509,
+  "total": 513,
   "entries": [
     {
       "investigation_id": "2026-06-11-19-02-43-000-27365701077",
-      "run_id": 27365701077,
+      "run_id": "27365701077",
       "run_url": "https://github.com/openvinotoolkit/openvino/actions/runs/27365701077",
       "workflow_name": "",
       "timestamp": "",
@@ -15,7 +15,7 @@
     },
     {
       "investigation_id": "2026-06-22-08-32-35-804-27831497569",
-      "run_id": 27831497569,
+      "run_id": "27831497569",
       "run_url": "https://github.com/openvinotoolkit/openvino/actions/runs/27831497569",
       "workflow_name": "",
       "timestamp": "",
@@ -26,7 +26,7 @@
     },
     {
       "investigation_id": "2026-06-22-08-43-45-000-27831497569",
-      "run_id": 27831497569,
+      "run_id": "27831497569",
       "run_url": "https://github.com/openvinotoolkit/openvino/actions/runs/27831497569",
       "workflow_name": "",
       "timestamp": "",
@@ -37,18 +37,18 @@
     },
     {
       "investigation_id": "2026-06-22-10-42-57-000-27941353934",
-      "run_id": 27941353934,
+      "run_id": "27941353934",
       "run_url": "",
       "workflow_name": "",
       "timestamp": "2026-06-22T10:42:57Z",
       "title": "test_classification_sample_async_fp16 times out in Samples smoke tests",
       "category": "Flaky Test",
       "signature_hash": "",
-      "pr_number": 36430
+      "pr_number": "36430"
     },
     {
       "investigation_id": "2026-06-22-10-58-47-000-27941353861",
-      "run_id": 27941353861,
+      "run_id": "27941353861",
       "run_url": "https://github.com/openvinotoolkit/openvino/actions/runs/27941353861",
       "workflow_name": "",
       "timestamp": "",
@@ -59,7 +59,7 @@
     },
     {
       "investigation_id": "2026-06-22-11-22-00-000-27946523251",
-      "run_id": 27946523251,
+      "run_id": "27946523251",
       "run_url": "https://github.com/openvinotoolkit/openvino/actions/runs/27946523251",
       "workflow_name": "",
       "timestamp": "",
@@ -70,51 +70,51 @@
     },
     {
       "investigation_id": "2026-06-22-11-37-47-000-27943348992",
-      "run_id": 27943348992,
+      "run_id": "27943348992",
       "run_url": "",
       "workflow_name": "",
       "timestamp": "2026-06-22T11:37:47Z",
       "title": "",
       "category": "Flaky Test",
       "signature_hash": "",
-      "pr_number": 33769
+      "pr_number": "33769"
     },
     {
       "investigation_id": "2026-06-22-12-08-00-000-27946517601",
-      "run_id": 27946517601,
+      "run_id": "27946517601",
       "run_url": "https://github.com/openvinotoolkit/openvino/actions/runs/27946517601",
       "workflow_name": "",
       "timestamp": "2026-06-22T12:08:00Z",
       "title": "",
       "category": "Flaky Test",
       "signature_hash": "",
-      "pr_number": 36430
+      "pr_number": "36430"
     },
     {
       "investigation_id": "2026-06-22-12-21-02-404-27946518375",
-      "run_id": 27946518375,
+      "run_id": "27946518375",
       "run_url": "https://github.com/openvinotoolkit/openvino/actions/runs/27946518375",
       "workflow_name": "",
       "timestamp": "2026-06-22T12:21:02Z",
       "title": "",
       "category": "Flaky Test",
       "signature_hash": "",
-      "pr_number": 33769
+      "pr_number": "33769"
     },
     {
       "investigation_id": "2026-06-26-06-52-23-000-28219131186",
-      "run_id": 28219131186,
+      "run_id": "28219131186",
       "run_url": "",
       "workflow_name": "",
       "timestamp": "2026-06-26T06:52:23Z",
       "title": "",
       "category": "Flaky Test",
       "signature_hash": "",
-      "pr_number": 36518
+      "pr_number": "36518"
     },
     {
       "investigation_id": "2026-06-26-15-08-57-000-28243842474",
-      "run_id": 28243842474,
+      "run_id": "28243842474",
       "run_url": "https://github.com/openvinotoolkit/openvino/actions/runs/28243842474",
       "workflow_name": "",
       "timestamp": "2026-06-26T15:09:15Z",
@@ -125,7 +125,7 @@
     },
     {
       "investigation_id": "2026-06-29-10-53-13-000-28260319677",
-      "run_id": 28260319677,
+      "run_id": "28260319677",
       "run_url": "https://github.com/openvinotoolkit/openvino/actions/runs/28260319677",
       "workflow_name": "",
       "timestamp": "2026-06-29T10:53:13Z",
@@ -136,25 +136,25 @@
     },
     {
       "investigation_id": "2026-06-29-12-07-51-000-28366156201",
-      "run_id": 28366156201,
+      "run_id": "28366156201",
       "run_url": "https://github.com/openvinotoolkit/openvino/actions/runs/28366156201",
       "workflow_name": "",
       "timestamp": "2026-06-29T12:07:51Z",
       "title": "",
       "category": "Flaky Test",
       "signature_hash": "",
-      "pr_number": 36592
+      "pr_number": "36592"
     },
     {
       "investigation_id": "2026-06-29-12-18-57-000-28161192347",
-      "run_id": 28161192347,
+      "run_id": "28161192347",
       "run_url": "https://github.com/openvinotoolkit/openvino/actions/runs/28161192347",
       "workflow_name": "",
       "timestamp": "2026-06-29T12:18:57Z",
       "title": "test_keras_lstm_flags_float32 fails with LSTM accuracy mismatch on CPU",
       "category": "Flaky Test",
       "signature_hash": "",
-      "pr_number": 36510
+      "pr_number": "36510"
     },
     {
       "investigation_id": "2026-06-29-15-59-13-000-28379764406",
@@ -169,14 +169,14 @@
     },
     {
       "investigation_id": "2026-06-29-21-12-18-000-28401943026",
-      "run_id": 28401943026,
+      "run_id": "28401943026",
       "run_url": "https://github.com/openvinotoolkit/openvino/actions/runs/28401943026",
       "workflow_name": "",
       "timestamp": "2026-06-29T21:12:18Z",
       "title": "pip install fails - PyPI returns truncated JSON response for grpcio package index",
       "category": "Network",
       "signature_hash": "",
-      "pr_number": 36445
+      "pr_number": "36445"
     },
     {
       "investigation_id": "2026-06-30-06-54-51-000-28425259819",
@@ -191,7 +191,7 @@
     },
     {
       "investigation_id": "2026-06-30-09-45-30-982-27757418260",
-      "run_id": 27757418260,
+      "run_id": "27757418260",
       "run_url": "https://github.com/openvinotoolkit/openvino/actions/runs/27757418260",
       "workflow_name": "",
       "timestamp": "2026-06-30T09:45:30Z",
@@ -209,22 +209,22 @@
       "title": "hello_classification_c crashes with ld.so dl-sort-maps DFS assertion on ARM64",
       "category": "Infrastructure",
       "signature_hash": "39ded9b2c8a06334",
-      "pr_number": 36427
+      "pr_number": "36427"
     },
     {
       "investigation_id": "2026-07-01-09-51-46-000-28505410343",
-      "run_id": 28505410343,
+      "run_id": "28505410343",
       "run_url": "https://github.com/openvinotoolkit/openvino/actions/runs/28505410343",
       "workflow_name": "",
       "timestamp": "2026-07-01T09:51:46Z",
       "title": "",
       "category": "Infrastructure",
       "signature_hash": "",
-      "pr_number": 36640
+      "pr_number": "36640"
     },
     {
       "investigation_id": "2026-07-01-10-28-17-000-28505410481",
-      "run_id": 28505410481,
+      "run_id": "28505410481",
       "run_url": "https://github.com/openvinotoolkit/openvino/actions/runs/28505410481",
       "workflow_name": "",
       "timestamp": "2026-07-01T10:28:17Z",
@@ -5520,6 +5520,48 @@
       "category": "Infrastructure",
       "signature_hash": "6045e62488e3bf4e",
       "pr_number": "40519"
+    },
+    {
+      "investigation_id": "2026-12-02-15-16-28-184-46895778769",
+      "run_id": "46895778769",
+      "timestamp": "2026-12-02T15:16:28.184Z",
+      "title": "GatedDeltaNet fusion tests blocked by Hugging Face API rate limit",
+      "category": "External Service",
+      "signature_hash": "391fe92c2ec33482",
+      "pr_number": "40358"
+    },
+    {
+      "investigation_id": "2026-12-02-15-33-32-117-46897268372",
+      "run_id": "46897268372",
+      "run_url": "https://github.com/openvinotoolkit/openvino/actions/runs/46897268372",
+      "workflow_name": "Linux (Ubuntu 22.04, Python 3.11)",
+      "timestamp": "2026-12-02T15:33:32Z",
+      "title": "Hugging Face Hub 429 rate limit fails PyTorch model-hub tests",
+      "category": "External Service",
+      "signature_hash": "391fe92c2ec33482",
+      "pr_number": "40419"
+    },
+    {
+      "investigation_id": "2026-12-02-20-33-52-211-46941624433",
+      "run_id": "46941624433",
+      "run_url": "https://github.com/openvinotoolkit/openvino/actions/runs/46941624433",
+      "workflow_name": "Linux (Ubuntu 22.04, Python 3.11)",
+      "timestamp": "2026-12-02T20:33:52Z",
+      "title": "PyTorch LLM model-hub test fails: Hugging Face proxy drops connection (RemoteProtocolError)",
+      "category": "Network",
+      "signature_hash": "6ca45aa965b378ca",
+      "pr_number": "40589"
+    },
+    {
+      "investigation_id": "2026-12-02-22-06-46-243-46964672806",
+      "run_id": "46964672806",
+      "run_url": "https://github.com/openvinotoolkit/openvino/actions/runs/46964672806",
+      "workflow_name": "Windows (VS 2022, Python 3.11, Release)",
+      "timestamp": "2026-12-02T22:06:46Z",
+      "title": "TestKerasLSTM test_keras_lstm_flags_float32 numerical accuracy mismatch with dropout",
+      "category": "Flaky Test",
+      "signature_hash": "a284d27dfee44614",
+      "pr_number": "40358"
     }
   ]
 }
