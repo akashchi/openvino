@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "total": 513,
+  "total": 523,
   "entries": [
     {
       "investigation_id": "2026-06-11-19-02-43-000-27365701077",
@@ -5562,6 +5562,112 @@
       "category": "Flaky Test",
       "signature_hash": "a284d27dfee44614",
       "pr_number": "40358"
+    },
+    {
+      "investigation_id": "2026-12-03-09-31-17-859-46931013025",
+      "run_id": "46931013025",
+      "run_url": "https://github.com/openvinotoolkit/openvino/actions/runs/46931013025",
+      "workflow_name": "Linux (Ubuntu 22.04, Python 3.11)",
+      "timestamp": "2026-12-03T09:31:17Z",
+      "title": "SparsePA CPU InvalidInputs tests fail: invalid input accepted",
+      "category": "Code Issue",
+      "signature_hash": "775671ee3ec5e7e4",
+      "pr_number": "40515"
+    },
+    {
+      "investigation_id": "2026-12-03-12-13-35-826-47089288305",
+      "run_id": "47089288305",
+      "run_url": "https://github.com/openvinotoolkit/openvino/actions/runs/47089288305",
+      "workflow_name": "Windows (VS 2022, Python 3.11, Release)",
+      "timestamp": "2026-12-03T12:13:35Z",
+      "title": "CachingTest LoadMultiWithConfig_race import_model call count mismatch on Windows",
+      "category": "Flaky Test",
+      "signature_hash": "43e136cf67333978",
+      "pr_number": "40493"
+    },
+    {
+      "investigation_id": "2026-12-03-13-33-53-000-47102286801",
+      "run_id": "47102286801",
+      "run_url": "https://github.com/openvinotoolkit/openvino/actions/runs/47102286801",
+      "workflow_name": "Windows (VS 2022, Python 3.11, Release)",
+      "timestamp": "2026-12-03T13:33:53Z",
+      "title": "NPU GQA ImportRejectsORC unit tests fail: new ORC section size check fires before GQA-level checks",
+      "category": "Code Issue",
+      "signature_hash": "958ee1d14ae6e959",
+      "pr_number": "38201"
+    },
+    {
+      "investigation_id": "2026-12-03-14-03-32-000-47107390897",
+      "run_id": "47107390897",
+      "run_url": "https://github.com/openvinotoolkit/openvino/actions/runs/47107390897",
+      "workflow_name": "Windows (VS 2022, Python 3.11, Release)",
+      "timestamp": "2026-12-03T14:03:32Z",
+      "title": "NPU GQA ImportRejectsORC unit tests fail: new ORC section size check fires before GQA-level checks",
+      "category": "Code Issue",
+      "signature_hash": "958ee1d14ae6e959",
+      "pr_number": "40557"
+    },
+    {
+      "investigation_id": "2026-12-03-14-51-12-799-47121644037",
+      "run_id": "47121644037",
+      "run_url": "https://github.com/openvinotoolkit/openvino/actions/runs/47121644037",
+      "workflow_name": "Linux RISC-V (Ubuntu 24.04, Python 3.12)",
+      "timestamp": "2026-12-03T14:51:12Z",
+      "title": "Smart_CI job fails with a step stuck in_progress and no retrievable job logs",
+      "category": "Infrastructure",
+      "signature_hash": "52087c9e4e112059",
+      "pr_number": "38093"
+    },
+    {
+      "investigation_id": "2026-12-03-18-43-15-339-47159844192",
+      "run_id": "47159844192",
+      "run_url": "https://github.com/openvinotoolkit/openvino/actions/runs/47159844192",
+      "workflow_name": "Windows (VS 2022, Python 3.11, Release)",
+      "timestamp": "2026-12-03T18:43:15Z",
+      "title": "CachingTest LoadMultiWithConfig_race import_model call count mismatch on Windows",
+      "category": "Flaky Test",
+      "signature_hash": "43e136cf67333978",
+      "pr_number": "38093"
+    },
+    {
+      "investigation_id": "2026-12-03-20-48-07-833-47175390585",
+      "run_id": "47175390585",
+      "run_url": "https://github.com/openvinotoolkit/openvino/actions/runs/47175390585",
+      "workflow_name": "Linux (Ubuntu 22.04, Python 3.11)",
+      "timestamp": "2026-12-03T20:48:07Z",
+      "title": "SparsePA CPU InvalidInputs tests fail: invalid input accepted",
+      "category": "Code Issue",
+      "signature_hash": "775671ee3ec5e7e4",
+      "pr_number": "38201"
+    },
+    {
+      "investigation_id": "2026-12-03-21-07-13-107-47178704418",
+      "run_id": "47178704418",
+      "run_url": "https://github.com/openvinotoolkit/openvino/actions/runs/47178704418",
+      "workflow_name": "Linux (Ubuntu 22.04, Python 3.11)",
+      "timestamp": "2026-12-03T21:07:13Z",
+      "title": "SparsePA CPU InvalidInputs tests fail: invalid input accepted",
+      "category": "Code Issue",
+      "signature_hash": "775671ee3ec5e7e4",
+      "pr_number": "39587"
+    },
+    {
+      "investigation_id": "2026-12-03-22-16-37-188-47199833959",
+      "run_id": "47199833959",
+      "timestamp": "2026-12-03T22:16:37.188Z",
+      "title": "CachingTest teardown fails on a Windows cache-directory sharing violation",
+      "category": "Flaky Test",
+      "signature_hash": "1bf590cbb88911b2",
+      "pr_number": "39587"
+    },
+    {
+      "investigation_id": "2026-12-04-03-55-37-131-47251490404",
+      "run_id": "47251490404",
+      "timestamp": "2026-12-04T03:55:37Z",
+      "title": "iGPU tests cancelled by self-hosted runner shutdown signal",
+      "category": "Infrastructure",
+      "signature_hash": "39e65673e42b712c",
+      "pr_number": "40583"
     }
   ]
 }
