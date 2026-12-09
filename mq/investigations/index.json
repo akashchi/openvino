@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "total": 540,
+  "total": 551,
   "entries": [
     {
       "investigation_id": "2026-06-11-19-02-43-000-27365701077",
@@ -5841,6 +5841,127 @@
       "category": "Network",
       "signature_hash": "1808e665f1f70825",
       "pr_number": "39843"
+    },
+    {
+      "investigation_id": "2026-12-08-20-23-33-514-48132601020",
+      "run_id": "48132601020",
+      "run_url": "https://github.com/openvinotoolkit/openvino/actions/runs/48132601020",
+      "workflow_name": "Windows (VS 2022, Python 3.11, Release)",
+      "timestamp": "2026-12-08T20:23:33Z",
+      "title": "CachingTest LoadMultiWithConfig_race import_model call count mismatch on Windows",
+      "category": "Flaky Test",
+      "signature_hash": "43e136cf67333978",
+      "pr_number": "40863"
+    },
+    {
+      "investigation_id": "2026-12-09-08-28-45-000-48246736639",
+      "run_id": "48246736639",
+      "run_url": "https://github.com/openvinotoolkit/openvino/actions/runs/48246736639",
+      "workflow_name": "Linux (Ubuntu 22.04, Python 3.11)",
+      "timestamp": "2026-12-09T08:28:45Z",
+      "title": "TestKerasLSTM test_keras_lstm_flags_float32 numerical accuracy mismatch with dropout",
+      "category": "Flaky Test",
+      "signature_hash": "a284d27dfee44614",
+      "pr_number": "40400"
+    },
+    {
+      "investigation_id": "2026-12-09-09-33-51-112-48257958550",
+      "run_id": "48257958550",
+      "run_url": "https://github.com/openvinotoolkit/openvino/actions/runs/48257958550",
+      "workflow_name": "Linux (Ubuntu 22.04, Python 3.11)",
+      "timestamp": "2026-12-09T09:33:51Z",
+      "title": "HF proxy 429 rate limit fails PyTorch PagedAttention llava-next model-hub tests",
+      "category": "External Service",
+      "signature_hash": "5e7a2444064aaf30",
+      "pr_number": "40863"
+    },
+    {
+      "investigation_id": "2026-12-09-10-08-22-234-48274955918",
+      "run_id": "48274955918",
+      "run_url": "https://github.com/openvinotoolkit/openvino/actions/runs/48274955918",
+      "workflow_name": "Linux (Ubuntu 24.04, Python 3.12)",
+      "timestamp": "2026-12-09T10:08:22Z",
+      "title": "GPU plugin build fails: undeclared OV_CAPTURE_CPY_AND_THIS in fuse_moe_shared_expert.cpp after macro removal",
+      "category": "Code Issue",
+      "signature_hash": "dd17ac9a421ab56a",
+      "pr_number": "40805"
+    },
+    {
+      "investigation_id": "2026-12-09-10-43-47-000-48275987419",
+      "run_id": "48275987419",
+      "run_url": "https://github.com/openvinotoolkit/openvino/actions/runs/48275987419",
+      "workflow_name": "Clang-tidy static analysis (Ubuntu 24.04, Python 3.12, Clang-18, Clang-tidy-18)",
+      "timestamp": "2026-12-09T10:43:47Z",
+      "title": "GPU plugin clang-tidy build fails: undeclared OV_CAPTURE_CPY_AND_THIS in fuse_moe_shared_expert.cpp",
+      "category": "Code Issue",
+      "signature_hash": "dd17ac9a421ab56a",
+      "pr_number": "40590"
+    },
+    {
+      "investigation_id": "2026-12-09-11-34-30-000-48276129416",
+      "run_id": "48276129416",
+      "run_url": "https://github.com/openvinotoolkit/openvino/actions/runs/48276129416",
+      "workflow_name": "Windows (VS 2022, Python 3.11, Release)",
+      "timestamp": "2026-12-09T11:34:30Z",
+      "title": "GPU plugin build fails: undeclared OV_CAPTURE_CPY_AND_THIS in fuse_moe_shared_expert.cpp",
+      "category": "Code Issue",
+      "signature_hash": "dd17ac9a421ab56a",
+      "pr_number": "40680"
+    },
+    {
+      "investigation_id": "2026-12-09-13-21-04-000-48283516846",
+      "run_id": "48283516846",
+      "run_url": "https://github.com/openvinotoolkit/openvino/actions/runs/48283516846",
+      "workflow_name": "Windows (VS 2022, Python 3.11, Release)",
+      "timestamp": "2026-12-09T13:21:04Z",
+      "title": "CPU functional tests fail with Not enough CPU resources on tensor-parallel MatMul tests",
+      "category": "Infrastructure",
+      "signature_hash": "c0a049cd23cea298",
+      "pr_number": "40680"
+    },
+    {
+      "investigation_id": "2026-12-09-13-40-39-040-48311470471",
+      "run_id": "48311470471",
+      "run_url": "https://github.com/openvinotoolkit/openvino/actions/runs/48311470471",
+      "workflow_name": "Manylinux 2_28",
+      "timestamp": "2026-12-09T13:40:39Z",
+      "title": "GPU plugin build fails: undeclared OV_CAPTURE_CPY_AND_THIS in fuse_moe_shared_expert.cpp",
+      "category": "Code Issue",
+      "signature_hash": "dd17ac9a421ab56a",
+      "pr_number": "40805"
+    },
+    {
+      "investigation_id": "2026-12-09-14-22-40-216-48311471102",
+      "run_id": "48311471102",
+      "run_url": "https://github.com/openvinotoolkit/openvino/actions/runs/48311471102",
+      "workflow_name": "Windows (VS 2022, Python 3.11, Debug)",
+      "timestamp": "2026-12-09T14:22:40Z",
+      "title": "GPU plugin build fails: undeclared OV_CAPTURE_CPY_AND_THIS in fuse_moe_shared_expert.cpp",
+      "category": "Code Issue",
+      "signature_hash": "dd17ac9a421ab56a",
+      "pr_number": "40805"
+    },
+    {
+      "investigation_id": "2026-12-09-14-43-20-000-48311471358",
+      "run_id": "48311471358",
+      "run_url": "https://github.com/openvinotoolkit/openvino/actions/runs/48311471358",
+      "workflow_name": "Windows (VS 2022, Python 3.11, Release)",
+      "timestamp": "2026-12-09T14:43:20Z",
+      "title": "GPU plugin build fails: undeclared OV_CAPTURE_CPY_AND_THIS in fuse_moe_shared_expert.cpp",
+      "category": "Code Issue",
+      "signature_hash": "dd17ac9a421ab56a",
+      "pr_number": "40805"
+    },
+    {
+      "investigation_id": "2026-12-09-16-18-16-549-48309382386",
+      "run_id": "48309382386",
+      "run_url": "https://github.com/openvinotoolkit/openvino/actions/runs/48309382386",
+      "workflow_name": "Windows (VS 2022, Python 3.11, Release)",
+      "timestamp": "2026-12-09T16:18:16Z",
+      "title": "CPU functional tests fail with Not enough CPU resources on tensor-parallel MatMul tests",
+      "category": "Infrastructure",
+      "signature_hash": "c0a049cd23cea298",
+      "pr_number": "40868"
     }
   ]
 }
