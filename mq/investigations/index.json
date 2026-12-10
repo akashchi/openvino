@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "total": 551,
+  "total": 565,
   "entries": [
     {
       "investigation_id": "2026-06-11-19-02-43-000-27365701077",
@@ -5962,6 +5962,160 @@
       "category": "Infrastructure",
       "signature_hash": "c0a049cd23cea298",
       "pr_number": "40868"
+    },
+    {
+      "investigation_id": "2026-12-09-18-53-51-675-48367761874",
+      "run_id": "48367761874",
+      "run_url": "https://github.com/openvinotoolkit/openvino/actions/runs/48367761874",
+      "workflow_name": "Linux ARM64 (Ubuntu 22.04, Python 3.11)",
+      "timestamp": "2026-12-09T18:53:51Z",
+      "title": "test_complex_inv (TestComplexInv FP16 on CPU) fails with framework accuracy mismatch",
+      "category": "Flaky Test",
+      "signature_hash": "eb870183266cd648",
+      "pr_number": "40882"
+    },
+    {
+      "investigation_id": "2026-12-09-19-26-35-841-48367761911",
+      "run_id": "48367761911",
+      "run_url": "https://github.com/openvinotoolkit/openvino/actions/runs/48367761911",
+      "workflow_name": "Linux (Ubuntu 24.04, Python 3.12)",
+      "timestamp": "2026-12-09T19:26:35Z",
+      "title": "PyTorch Layer Tests fail downloading OpenVINO wheels artifact with GetSignedArtifactURL ECONNRESET",
+      "category": "Network",
+      "signature_hash": "7d9ad33e171e91e4",
+      "pr_number": "40882"
+    },
+    {
+      "investigation_id": "2026-12-09-19-51-17-100-48367762123",
+      "run_id": "48367762123",
+      "run_url": "https://github.com/openvinotoolkit/openvino/actions/runs/48367762123",
+      "workflow_name": "Windows (VS 2022, Python 3.11, Release)",
+      "timestamp": "2026-12-09T19:51:17Z",
+      "title": "NPU Models Tests fail downloading TF Hub Kaggle model - connection refused (WinError 10061)",
+      "category": "Network",
+      "signature_hash": "3e1b5f493929bf46",
+      "pr_number": "40882"
+    },
+    {
+      "investigation_id": "2026-12-09-21-08-49-633-48396551002",
+      "run_id": "48396551002",
+      "run_url": "https://github.com/openvinotoolkit/openvino/actions/runs/48396551002",
+      "workflow_name": "Linux (Ubuntu 22.04, ARM64 cross-compilation, Python 3.11)",
+      "timestamp": "2026-12-09T21:08:49Z",
+      "title": "CPU functional tests artifact upload fails with ECONNREFUSED on self-hosted ARM64 runner",
+      "category": "Network",
+      "signature_hash": "b6957c2b9e09de1c",
+      "pr_number": "40630"
+    },
+    {
+      "investigation_id": "2026-12-09-21-54-06-763-48396556748",
+      "run_id": "48396556748",
+      "run_url": "https://github.com/openvinotoolkit/openvino/actions/runs/48396556748",
+      "workflow_name": "Windows (VS 2022, Python 3.11, Release)",
+      "timestamp": "2026-12-09T21:54:06Z",
+      "title": "Artifact upload fails with ECONNREFUSED from GitHub artifact service on self-hosted runners",
+      "category": "Network",
+      "signature_hash": "b6957c2b9e09de1c",
+      "pr_number": "40946"
+    },
+    {
+      "investigation_id": "2026-12-09-22-17-05-673-48396607562",
+      "run_id": "48396607562",
+      "run_url": "https://github.com/openvinotoolkit/openvino/actions/runs/48396607562",
+      "workflow_name": "Linux (Ubuntu 22.04, Python 3.11)",
+      "timestamp": "2026-12-09T22:17:05Z",
+      "title": "TestKerasLSTM test_keras_lstm_flags_float32 numerical accuracy mismatch with dropout",
+      "category": "Flaky Test",
+      "signature_hash": "a284d27dfee44614",
+      "pr_number": "40947"
+    },
+    {
+      "investigation_id": "2026-12-10-08-18-04-083-48485850279",
+      "run_id": "48485850279",
+      "run_url": "https://github.com/openvinotoolkit/openvino/actions/runs/48485850279",
+      "workflow_name": "Windows (VS 2022, Python 3.11, Release)",
+      "timestamp": "2026-12-10T08:18:04Z",
+      "title": "TensorFlow Hub cache rename denied during Windows NPU model loading",
+      "category": "Infrastructure",
+      "signature_hash": "6045e62488e3bf4e",
+      "pr_number": "39624"
+    },
+    {
+      "investigation_id": "2026-12-10-10-13-15-197-48497220365",
+      "run_id": "48497220365",
+      "run_url": "https://github.com/openvinotoolkit/openvino/actions/runs/48497220365",
+      "workflow_name": "Linux (Ubuntu 22.04, Python 3.11)",
+      "timestamp": "2026-12-10T10:13:15Z",
+      "title": "iGPU unit test smoke_paged_attention_feature_bidir fails GPU numeric tolerance check",
+      "category": "Code Issue",
+      "signature_hash": "a28c280606e71e28",
+      "pr_number": "38866"
+    },
+    {
+      "investigation_id": "2026-12-10-14-05-58-268-48539738194",
+      "run_id": "48539738194",
+      "run_url": "https://github.com/openvinotoolkit/openvino/actions/runs/48539738194",
+      "workflow_name": "Linux ARM64 (Ubuntu 22.04, Python 3.11)",
+      "timestamp": "2026-12-10T14:05:58Z",
+      "title": "test_complex_inv (TestComplexInv FP16 on CPU) fails with framework accuracy mismatch",
+      "category": "Flaky Test",
+      "signature_hash": "eb870183266cd648",
+      "pr_number": "37436"
+    },
+    {
+      "investigation_id": "2026-12-10-14-29-44-450-48550440501",
+      "run_id": "48550440501",
+      "run_url": "https://github.com/openvinotoolkit/openvino/actions/runs/48550440501",
+      "workflow_name": "Linux (Ubuntu 22.04, Python 3.11)",
+      "timestamp": "2026-12-10T14:29:44Z",
+      "title": "smoke_GatherND8OutOfRangeIndices tests fail - CPU plugin does not throw ov::Exception on out-of-range indices",
+      "category": "Code Issue",
+      "signature_hash": "38c2977e6da0ab20",
+      "pr_number": "40982"
+    },
+    {
+      "investigation_id": "2026-12-10-16-07-36-934-48567940712",
+      "run_id": "48567940712",
+      "run_url": "https://github.com/openvinotoolkit/openvino/actions/runs/48567940712",
+      "workflow_name": "Windows (VS 2022, Python 3.11, Release)",
+      "timestamp": "2026-12-10T16:07:36Z",
+      "title": "CachingTest LoadMultiWithConfig_race import_model call count mismatch on Windows",
+      "category": "Flaky Test",
+      "signature_hash": "43e136cf67333978",
+      "pr_number": "38802"
+    },
+    {
+      "investigation_id": "2026-12-10-16-36-07-939-48588063061",
+      "run_id": "48588063061",
+      "run_url": "https://github.com/openvinotoolkit/openvino/actions/runs/48588063061",
+      "workflow_name": "Linux ARM64 (Ubuntu 22.04, Python 3.11)",
+      "timestamp": "2026-12-10T16:36:07Z",
+      "title": "ARM CPU functional test conv_fq.cpp fails to compile: no match for operator<< on pair<PartialShape, vector<Shape>>",
+      "category": "Code Issue",
+      "signature_hash": "c421f352d6e444cb",
+      "pr_number": "39662"
+    },
+    {
+      "investigation_id": "2026-12-10-17-31-42-298-48573782686",
+      "run_id": "48573782686",
+      "run_url": "https://github.com/openvinotoolkit/openvino/actions/runs/48573782686",
+      "workflow_name": "Windows (VS 2022, Python 3.11, Release)",
+      "timestamp": "2026-12-10T17:31:42Z",
+      "title": "CPU functional tests worker crash - suite count mismatch in parallel runner",
+      "category": "Flaky Test",
+      "signature_hash": "16d4ac149e87a952",
+      "pr_number": "40982"
+    },
+    {
+      "investigation_id": "2026-12-10-18-42-24-455-48607551751",
+      "run_id": "48607551751",
+      "run_url": "https://github.com/openvinotoolkit/openvino/actions/runs/48607551751",
+      "workflow_name": "Linux (Ubuntu 24.04, Python 3.12)",
+      "timestamp": "2026-12-10T18:42:24Z",
+      "title": "Artifact upload fails with ECONNREFUSED from GitHub artifact service on self-hosted runners",
+      "category": "Network",
+      "signature_hash": "b6957c2b9e09de1c",
+      "pr_number": "40860"
     }
   ]
 }
