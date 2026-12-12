@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.0",
+  "investigation_id": "2026-12-12-16-19-21-426-48986605003",
+  "timestamp": "2026-12-12T16:19:21Z",
+  "run_id": "48986605003",
+  "run_url": "https://github.com/openvinotoolkit/openvino/actions/runs/48986605003",
+  "workflow_name": "Windows (VS 2022, Python 3.11, Release)",
+  "pr_number": "40981",
+  "pr_url": "https://github.com/openvinotoolkit/openvino/pull/40981",
+  "author": "yury-intel",
+  "category": "Network",
+  "title": "NPU Models Tests fail downloading TF Hub Kaggle model - connection refused (WinError 10061)",
+  "signature": "urlopen error winerror 10061 no connection could be made because the target machine actively refused it|Network",
+  "signature_hash": "3e1b5f493929bf46",
+  "confidence": "High",
+  "failed_jobs": [
+    {
+      "name": "NPU Models Tests / 5010",
+      "conclusion": "failure",
+      "symptom": "Step 'TensorFlow Models Tests - NPU compile-only (convert_model)' failed: test_convert_model_precommit[NPU-esrgan-tf2] could not load the TF Hub model from www.kaggle.com (URLError WinError 10061); 1 failed, 7 passed, 7 skipped, 1 xfailed"
+    },
+    {
+      "name": "ci/gha_overall_status_windows",
+      "conclusion": "failure",
+      "symptom": "Check status of all jobs exited 1 because NPU Models Tests failed (downstream consequence, no independent fault)"
+    }
+  ],
+  "key_errors": [
+    "E           URLError: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>",
+    "install\\tests\\model_hub_tests\\models_hub_common\\multiprocessing_utils.py:73: ProcessError",
+    "FAILED install\\tests\\model_hub_tests\\tensorflow\\test_tf_convert_model.py::TestTFHubConvertModel::test_convert_model_precommit[NPU-esrgan-tf2-https:\\www.kaggle.com\\models\\kaggle\\esrgan-tf2\\...] - multiprocessing.context.ProcessError",
+    "= 1 failed, 7 passed, 7 skipped, 937 deselected, 1 xfailed, 2 warnings in 130.12s (0:02:10) =",
+    "##[error]Process completed with exit code 1."
+  ],
+  "root_cause": "The NPU Models Tests job (runner aks-win-4-cores-8gb-test) runs the TF Hub precommit conversion test. load_model() in test_tf_convert_model.py calls hub.load() on a www.kaggle.com model URL. tensorflow_hub downloads the model, urllib follows a 302 redirect (http_error_302), and the follow-up HTTPS connection was actively refused (WinError 10061). This is an external/egress network failure in test setup, before any NPU compile step. It does not touch the files changed by PR #40981 (intel_gpu tests and windows_vs2022_release.yml). The analysis covers attempt 1 of the run; attempt 2 was already in progress (triggered by github-actions[bot]) when the investigation ran.",
+  "reproduction_steps": "N/A - depends on the Windows NPU runner's network path to www.kaggle.com; not reproducible outside CI.",
+  "recommended_actions": [
+    "No code change is needed for PR #40981: rerun attempt 2 is already in progress and this signature is an external network refusal.",
+    "Track kaggle.com connection refusals on aks-win-4-cores-8gb-test runners; if they recur, route TF Hub/Kaggle model downloads through the existing proxy or a pre-cached model artifact.",
+    "Consider retry with backoff around hub.load() in tests/model_hub_tests/tensorflow/test_tf_convert_model.py so transient refusals do not fail the NPU precommit job."
+  ],
+  "prevention_strategies": "Keep external model downloads in NPU CI behind a proxy or cache with a pinned artifact. Track kaggle.com and hf.co connection errors per runner pool so a regional or egress problem shows up as one recurring signature rather than separate PR failures.",
+  "historical_context": "Same signature 3e1b5f493929bf46 was first recorded in run 48367762123 (PR 40882, 2026-12-09); this is its second occurrence. Related Network patterns in the same NPU job: dfd265b1c0ea3af5 (EasyOCR DNS failure, errno 11001). The text 'No connection could be made' is already approved in .github/scripts/workflow_rerun/errors_to_look_for.json (ticket 171953), so no new rerun proposal is needed."
+}

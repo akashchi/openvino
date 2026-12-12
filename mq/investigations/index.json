@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "total": 613,
+  "total": 614,
   "entries": [
     {
       "investigation_id": "2026-06-11-19-02-43-000-27365701077",
@@ -6639,6 +6639,17 @@
       "title": "Artifact upload fails with ECONNREFUSED from GitHub artifact service on self-hosted runners",
       "category": "Network",
       "signature_hash": "b6957c2b9e09de1c",
+      "pr_number": "40981"
+    },
+    {
+      "investigation_id": "2026-12-12-16-19-21-426-48986605003",
+      "run_id": "48986605003",
+      "run_url": "https://github.com/openvinotoolkit/openvino/actions/runs/48986605003",
+      "workflow_name": "Windows (VS 2022, Python 3.11, Release)",
+      "timestamp": "2026-12-12T16:19:21Z",
+      "title": "NPU Models Tests fail downloading TF Hub Kaggle model - connection refused (WinError 10061)",
+      "category": "Network",
+      "signature_hash": "3e1b5f493929bf46",
       "pr_number": "40981"
     }
   ]
