@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "investigation_id": "2026-12-12-15-42-23-683-48986604922",
+  "timestamp": "2026-12-12T15:42:23Z",
+  "run_id": "48986604922",
+  "run_url": "https://github.com/openvinotoolkit/openvino/actions/runs/48986604922",
+  "workflow_name": "Linux ARM64 (Ubuntu 22.04, Python 3.11)",
+  "pr_number": "40981",
+  "pr_url": "https://github.com/openvinotoolkit/openvino/pull/40981",
+  "author": "yury-intel",
+  "category": "Network",
+  "title": "Artifact upload fails with ECONNREFUSED from GitHub artifact service on self-hosted runners",
+  "signature": "Failed to CreateArtifact: Unable to make request: ECONNREFUSED|Network",
+  "signature_hash": "b6957c2b9e09de1c",
+  "confidence": "High",
+  "failed_jobs": [
+    {
+      "name": "PyTorch Models tests / PyTorch Models tests",
+      "conclusion": "failure",
+      "symptom": "All pytest suites passed (last: 35 passed, 3 skipped); the Upload Test Results step (ababushk/upload-artifact) failed with Failed to CreateArtifact: Unable to make request: ECONNREFUSED on runner aks-linux-16-cores-32gb-arm"
+    },
+    {
+      "name": "ci/gha_overall_status_linux_arm64",
+      "conclusion": "failure",
+      "symptom": "Aggregate status job failed because PyTorch Models tests failed (exit code 1)"
+    }
+  ],
+  "key_errors": [
+    "2026-12-12T15:28:22.9761421Z ##[error]Failed to CreateArtifact: Unable to make request: ECONNREFUSED",
+    "[VERBOSE] Calling artifact.uploadArtifact with name 'test-results-torch-models-precommit', 11 file(s), root '/__w/openvino/openvino/install/tests'",
+    "======================== 35 passed, 3 skipped, 226 warnings in 63.29s (0:01:03) ========================",
+    "If you are using self-hosted runners, please make sure your runner has access to all GitHub endpoints",
+    "2026-12-12T15:31:01.5983852Z ##[error]Process completed with exit code 1.  (ci/gha_overall_status_linux_arm64)"
+  ],
+  "root_cause": "The model tests themselves passed. The failure is in the post-test Upload Test Results step (job_pytorch_models_tests.yml, line 293, ababushk/upload-artifact). The action could not open a connection to the GitHub Actions artifact service (CreateArtifact returned ECONNREFUSED) from the self-hosted aks-linux-16-cores-32gb-arm runner, so the job failed on upload only. This is a runner-to-GitHub service connectivity failure, not a code problem: the changed files (GPU CM tests and a windows workflow) are not exercised by the PyTorch model tests. The same signature has recurred 5 times across unrelated PRs, which points to a runner-pool network path issue. Transient: attempt 2 was already started automatically by github-actions[bot] at the time of analysis. The pip dependency-resolver messages and the tiktoken import notice in the log are benign and unrelated.",
+  "reproduction_steps": "N/A",
+  "recommended_actions": [
+    "No code change needed for this run. Attempt 2 of run 48986604922 was already in progress (triggered automatically by github-actions[bot]); verify its result.",
+    "If the upload fails again with ECONNREFUSED, check egress/proxy connectivity from the aks-linux-16-cores-32gb-arm runner pool to the GitHub Actions artifact service.",
+    "Consider a bounded retry around the Upload Test Results step in .github/workflows/job_pytorch_models_tests.yml for transient CreateArtifact connection errors.",
+    "Rerun pattern: the existing entry Unable to make request (ticket 135715, Network) in .github/scripts/workflow_rerun/errors_to_look_for.json already covers this error text, so no new proposal is needed."
+  ],
+  "prevention_strategies": "Track recurrence of ECONNREFUSED on self-hosted ARM64 runners across the CreateArtifact, FinalizeArtifact and ListArtifacts variants. A runner-pool network fix would remove this whole Network signature family, and a retry in the upload steps would absorb single-shot connection failures.",
+  "historical_context": "Signature b6957c2b9e09de1c (Failed to CreateArtifact: Unable to make request: ECONNREFUSED) previously recorded 4 times (last 2026-12-10, runs 48607551751, 48396556748, 48396551002, 36576906053; PRs 40860, 40946, 40630, 38466); this run makes 5. Related signatures in the same family: 0c33a04c2cbe783c (FinalizeArtifact ECONNREFUSED, count 5) and 1808e665f1f70825 (ListArtifacts ECONNREFUSED, count 9). No recurring-escalation threshold was reached for this signature in the last 12 hours (1 occurrence)."
+}
