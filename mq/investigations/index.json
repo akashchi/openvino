@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "total": 646,
+  "total": 672,
   "entries": [
     {
       "investigation_id": "2026-06-11-19-02-43-000-27365701077",
@@ -6995,6 +6995,282 @@
       "category": "Code Issue",
       "signature_hash": "dd17ac9a421ab56a",
       "pr_number": "40495"
+    },
+    {
+      "investigation_id": "2026-12-15-23-56-00-000-49671076180",
+      "run_id": "49671076180",
+      "run_url": "https://github.com/openvinotoolkit/openvino/actions/runs/49671076180",
+      "workflow_name": "Clang-tidy static analysis (Ubuntu 24.04, Python 3.12, Clang-18, Clang-tidy-18)",
+      "timestamp": "2026-12-15T23:56:00Z",
+      "title": "Build fails: undeclared OV_CAPTURE_CPY_AND_THIS lambda capture (macro removed from master)",
+      "category": "Code Issue",
+      "signature_hash": "dd17ac9a421ab56a",
+      "pr_number": "38941"
+    },
+    {
+      "investigation_id": "2026-12-16-00-40-00-000-49671064848",
+      "run_id": "49671064848",
+      "run_url": "https://github.com/openvinotoolkit/openvino/actions/runs/49671064848",
+      "workflow_name": "Linux (Ubuntu 22.04, Python 3.11)",
+      "timestamp": "2026-12-16T00:40:00Z",
+      "title": "ONNX Python backend tests fail: XPASS(strict) on bfloat16/float16 Attention, Celu, Compress, Einsum, OneHot, ReverseSequence, Unique with onnx 1.23.2",
+      "category": "Dependencies",
+      "signature_hash": "6832b11d6729e982",
+      "pr_number": "39987"
+    },
+    {
+      "investigation_id": "2026-12-16-00-55-02-000-49683907000",
+      "run_id": "49683907000",
+      "run_url": "https://github.com/openvinotoolkit/openvino/actions/runs/49683907000",
+      "workflow_name": "Linux ARM64 (Ubuntu 22.04, Python 3.11)",
+      "timestamp": "2026-12-16T00:55:02Z",
+      "title": "Build fails: undeclared OV_CAPTURE_CPY_AND_THIS lambda capture (macro removed from master)",
+      "category": "Code Issue",
+      "signature_hash": "dd17ac9a421ab56a",
+      "pr_number": "40495"
+    },
+    {
+      "investigation_id": "2026-12-16-01-26-18-681-49683910791",
+      "run_id": "49683910791",
+      "run_url": "https://github.com/openvinotoolkit/openvino/actions/runs/49683910791",
+      "workflow_name": "Clang-tidy static analysis (Ubuntu 24.04, Python 3.12, Clang-18, Clang-tidy-18)",
+      "timestamp": "2026-12-16T01:26:18Z",
+      "title": "Build fails: undeclared OV_CAPTURE_CPY_AND_THIS lambda capture (macro not defined in master)",
+      "category": "Code Issue",
+      "signature_hash": "dd17ac9a421ab56a",
+      "pr_number": "38941"
+    },
+    {
+      "investigation_id": "2026-12-16-02-06-00-000-49683906943",
+      "run_id": "49683906943",
+      "run_url": "https://github.com/openvinotoolkit/openvino/actions/runs/49683906943",
+      "workflow_name": "Windows (VS 2022, Python 3.11, Release)",
+      "timestamp": "2026-12-16T02:06:00Z",
+      "title": "CachingTest LoadMultiWithConfig_race import_model call count mismatch on Windows",
+      "category": "Flaky Test",
+      "signature_hash": "43e136cf67333978",
+      "pr_number": "40495"
+    },
+    {
+      "investigation_id": "2026-12-16-02-38-50-207-49700907450",
+      "run_id": "49700907450",
+      "run_url": "https://github.com/openvinotoolkit/openvino/actions/runs/49700907450",
+      "workflow_name": "Linux (Ubuntu 22.04, ARM64 cross-compilation, Python 3.11)",
+      "timestamp": "2026-12-16T02:38:50Z",
+      "title": "Build fails: undeclared OV_CAPTURE_CPY_AND_THIS lambda capture (macro not defined in master)",
+      "category": "Code Issue",
+      "signature_hash": "dd17ac9a421ab56a",
+      "pr_number": "40495"
+    },
+    {
+      "investigation_id": "2026-12-16-03-04-30-000-49700907507",
+      "run_id": "49700907507",
+      "run_url": "https://github.com/openvinotoolkit/openvino/actions/runs/49700907507",
+      "workflow_name": "Clang-tidy static analysis (Ubuntu 24.04, Python 3.12, Clang-18, Clang-tidy-18)",
+      "timestamp": "2026-12-16T03:04:30Z",
+      "title": "Build fails: undeclared OV_CAPTURE_CPY_AND_THIS lambda capture (macro not defined in master)",
+      "category": "Code Issue",
+      "signature_hash": "dd17ac9a421ab56a",
+      "pr_number": "40495"
+    },
+    {
+      "investigation_id": "2026-12-16-03-19-26-773-49705088480",
+      "run_id": "49705088480",
+      "run_url": "https://github.com/openvinotoolkit/openvino/actions/runs/49705088480",
+      "workflow_name": "Android",
+      "timestamp": "2026-12-16T03:19:26Z",
+      "title": "Build fails: undeclared OV_CAPTURE_CPY_AND_THIS lambda capture (macro not defined in master)",
+      "category": "Code Issue",
+      "signature_hash": "dd17ac9a421ab56a",
+      "pr_number": "41140"
+    },
+    {
+      "investigation_id": "2026-12-16-03-46-19-318-49710187305",
+      "run_id": "49710187305",
+      "run_url": "https://github.com/openvinotoolkit/openvino/actions/runs/49710187305",
+      "workflow_name": "Linux (Ubuntu 22.04, ARM64 cross-compilation, Python 3.11)",
+      "timestamp": "2026-12-16T03:46:19Z",
+      "title": "Build fails: undeclared OV_CAPTURE_CPY_AND_THIS lambda capture (macro not defined in master)",
+      "category": "Code Issue",
+      "signature_hash": "dd17ac9a421ab56a",
+      "pr_number": "40965"
+    },
+    {
+      "investigation_id": "2026-12-16-05-06-25-253-49711493731",
+      "run_id": "49711493731",
+      "run_url": "https://github.com/openvinotoolkit/openvino/actions/runs/49711493731",
+      "workflow_name": "Linux (Ubuntu 24.04, Python 3.12)",
+      "timestamp": "2026-12-16T05:06:25Z",
+      "title": "LLM accuracy GPU tests fail with HuggingFace 429 Too Many Requests",
+      "category": "External Service",
+      "signature_hash": "77096fab85d0c146",
+      "pr_number": "41140"
+    },
+    {
+      "investigation_id": "2026-12-16-06-17-10-000-49730507566",
+      "run_id": "49730507566",
+      "timestamp": "2026-12-16T06:17:10Z",
+      "title": "Build fails: undeclared OV_CAPTURE_CPY_AND_THIS lambda capture (macro not defined in master)",
+      "category": "Code Issue",
+      "signature_hash": "dd17ac9a421ab56a",
+      "run_url": "https://github.com/openvinotoolkit/openvino/actions/runs/49730507566",
+      "workflow_name": "Linux (Ubuntu 24.04, Python 3.12)",
+      "pr_number": "40406"
+    },
+    {
+      "investigation_id": "2026-12-16-06-33-55-103-49733592116",
+      "run_id": "49733592116",
+      "run_url": "https://github.com/openvinotoolkit/openvino/actions/runs/49733592116",
+      "workflow_name": "Linux (Ubuntu 22.04, Python 3.11)",
+      "timestamp": "2026-12-16T06:33:55Z",
+      "title": "Build fails: undeclared OV_CAPTURE_CPY_AND_THIS lambda capture (macro not defined in master)",
+      "category": "Code Issue",
+      "signature_hash": "dd17ac9a421ab56a",
+      "pr_number": "40433"
+    },
+    {
+      "investigation_id": "2026-12-16-07-12-53-517-49738174238",
+      "run_id": "49738174238",
+      "run_url": "https://github.com/openvinotoolkit/openvino/actions/runs/49738174238",
+      "workflow_name": "Linux (Ubuntu 22.04, Python 3.11)",
+      "timestamp": "2026-12-16T07:12:53Z",
+      "title": "Build fails: undeclared OV_CAPTURE_CPY_AND_THIS lambda capture (fuse_moe_scatter_reduce.cpp)",
+      "category": "Code Issue",
+      "signature_hash": "dd17ac9a421ab56a",
+      "pr_number": "40790"
+    },
+    {
+      "investigation_id": "2026-12-16-07-44-44-113-49738174036",
+      "run_id": "49738174036",
+      "run_url": "https://github.com/openvinotoolkit/openvino/actions/runs/49738174036",
+      "workflow_name": "Clang-tidy static analysis (Ubuntu 24.04, Python 3.12, Clang-18, Clang-tidy-18)",
+      "timestamp": "2026-12-16T07:44:44Z",
+      "title": "Build fails: undeclared OV_CAPTURE_CPY_AND_THIS lambda capture (fuse_moe_scatter_reduce.cpp)",
+      "category": "Code Issue",
+      "signature_hash": "dd17ac9a421ab56a",
+      "pr_number": "40790"
+    },
+    {
+      "investigation_id": "2026-12-16-08-24-40-638-49744782415",
+      "run_id": "49744782415",
+      "run_url": "https://github.com/openvinotoolkit/openvino/actions/runs/49744782415",
+      "workflow_name": "Android",
+      "timestamp": "2026-12-16T08:24:40Z",
+      "title": "Build fails: undeclared OV_CAPTURE_CPY_AND_THIS lambda capture (fuse_moe_scatter_reduce.cpp)",
+      "category": "Code Issue",
+      "signature_hash": "dd17ac9a421ab56a",
+      "pr_number": "39964"
+    },
+    {
+      "investigation_id": "2026-12-16-09-40-08-518-49745149681",
+      "run_id": "49745149681",
+      "run_url": "https://github.com/openvinotoolkit/openvino/actions/runs/49745149681",
+      "workflow_name": "Windows (VS 2022, Python 3.11, Release)",
+      "timestamp": "2026-12-16T09:40:08Z",
+      "title": "CPU functional tests fail with Not enough CPU resources on tensor-parallel MatMul tests",
+      "category": "Infrastructure",
+      "signature_hash": "c0a049cd23cea298",
+      "pr_number": "41028"
+    },
+    {
+      "investigation_id": "2026-12-16-10-12-00-000-49767455120",
+      "run_id": "49767455120",
+      "run_url": "https://github.com/openvinotoolkit/openvino/actions/runs/49767455120",
+      "workflow_name": "Windows (VS 2022, Python 3.11, Debug)",
+      "timestamp": "2026-12-16T10:12:00Z",
+      "title": "Build fails: undeclared OV_CAPTURE_CPY_AND_THIS lambda capture (fuse_moe_scatter_reduce.cpp)",
+      "category": "Code Issue",
+      "signature_hash": "dd17ac9a421ab56a",
+      "pr_number": "39755"
+    },
+    {
+      "investigation_id": "2026-12-16-10-25-31-962-49767348151",
+      "run_id": "49767348151",
+      "run_url": "https://github.com/openvinotoolkit/openvino/actions/runs/49767348151",
+      "workflow_name": "Clang-tidy static analysis (Ubuntu 24.04, Python 3.12, Clang-18, Clang-tidy-18)",
+      "timestamp": "2026-12-16T10:25:31Z",
+      "title": "Build fails: undeclared OV_CAPTURE_CPY_AND_THIS lambda capture (fuse_moe_scatter_reduce.cpp)",
+      "category": "Code Issue",
+      "signature_hash": "dd17ac9a421ab56a",
+      "pr_number": "40974"
+    },
+    {
+      "investigation_id": "2026-12-16-10-59-41-000-49772905323",
+      "run_id": "49772905323",
+      "run_url": "https://github.com/openvinotoolkit/openvino/actions/runs/49772905323",
+      "workflow_name": "Clang-tidy static analysis (Ubuntu 24.04, Python 3.12, Clang-18, Clang-tidy-18)",
+      "timestamp": "2026-12-16T10:59:41Z",
+      "title": "Build fails: undeclared OV_CAPTURE_CPY_AND_THIS lambda capture (fuse_moe_scatter_reduce.cpp)",
+      "category": "Code Issue",
+      "signature_hash": "dd17ac9a421ab56a",
+      "pr_number": "41101"
+    },
+    {
+      "investigation_id": "2026-12-16-11-39-28-995-49780686910",
+      "run_id": "49780686910",
+      "run_url": "https://github.com/openvinotoolkit/openvino/actions/runs/49780686910",
+      "workflow_name": "Windows (VS 2022, Python 3.11, Debug)",
+      "timestamp": "2026-12-16T11:39:28Z",
+      "title": "Windows Build fails storing artifacts to shared drive - disk full (WinError 112)",
+      "category": "Infrastructure",
+      "signature_hash": "32d3435950a13f58",
+      "pr_number": "39755"
+    },
+    {
+      "investigation_id": "2026-12-16-12-07-19-395-49785989203",
+      "run_id": "49785989203",
+      "timestamp": "2026-12-16T12:07:19.395Z",
+      "title": "Windows build cannot publish artifacts: shared drive reports disk full (WinError 112)",
+      "category": "Infrastructure",
+      "signature_hash": "32d3435950a13f58",
+      "pr_number": "41196"
+    },
+    {
+      "investigation_id": "2026-12-16-12-24-00-103-49780785285",
+      "run_id": "49780785285",
+      "timestamp": "2026-12-16T12:24:00.103Z",
+      "title": "ONNX backend tests fail with strict XPASS on bfloat16/float16",
+      "category": "Dependencies",
+      "signature_hash": "6832b11d6729e982",
+      "pr_number": "38891"
+    },
+    {
+      "investigation_id": "2026-12-16-13-04-22-781-49786087358",
+      "run_id": "49786087358",
+      "timestamp": "2026-12-16T13:04:22Z",
+      "title": "ONNX backend tests fail with strict XPASS on bfloat16/float16",
+      "category": "Dependencies",
+      "signature_hash": "6832b11d6729e982",
+      "pr_number": "41058"
+    },
+    {
+      "investigation_id": "2026-12-16-13-23-56-142-49788679424",
+      "run_id": "49788679424",
+      "timestamp": "2026-12-16T13:23:56Z",
+      "title": "ONNX backend tests fail with strict XPASS on bfloat16/float16",
+      "category": "Dependencies",
+      "signature_hash": "6832b11d6729e982",
+      "pr_number": "38891"
+    },
+    {
+      "investigation_id": "2026-12-16-13-44-46-716-49793153795",
+      "run_id": "49793153795",
+      "timestamp": "2026-12-16T13:44:46Z",
+      "title": "ONNX backend tests fail with strict XPASS on bfloat16/float16",
+      "category": "Dependencies",
+      "signature_hash": "6832b11d6729e982",
+      "pr_number": "41101"
+    },
+    {
+      "investigation_id": "2026-12-16-14-25-01-262-49802178261",
+      "run_id": "49802178261",
+      "run_url": "https://github.com/openvinotoolkit/openvino/actions/runs/49802178261",
+      "workflow_name": "Linux (Ubuntu 22.04, Python 3.11)",
+      "timestamp": "2026-12-16T14:25:01Z",
+      "title": "ONNX backend tests fail with strict XPASS on bfloat16/float16",
+      "category": "Dependencies",
+      "signature_hash": "6832b11d6729e982",
+      "pr_number": "41058"
     }
   ]
 }
