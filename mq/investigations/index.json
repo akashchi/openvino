@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "total": 692,
+  "total": 701,
   "entries": [
     {
       "investigation_id": "2026-06-11-19-02-43-000-27365701077",
@@ -2274,7 +2274,7 @@
       "run_url": "https://github.com/openvinotoolkit/openvino/actions/runs/32161677361",
       "workflow_name": "Debian Packages",
       "timestamp": "2026-08-18T18:18:11Z",
-      "title": "Debian Packages job fails — apt-get cannot connect to azure.archive.ubuntu.com",
+      "title": "Debian Packages job fails \u2014 apt-get cannot connect to azure.archive.ubuntu.com",
       "category": "Network",
       "signature_hash": "98edf6d4fbc865bd",
       "pr_number": "37485"
@@ -2340,7 +2340,7 @@
       "run_url": "https://github.com/openvinotoolkit/openvino/actions/runs/32234026072",
       "workflow_name": "Linux (Ubuntu 24.04, Python 3.12)",
       "timestamp": "2026-08-19T10:02:36Z",
-      "title": "Debian Packages install fails — apt-get cannot connect to azure.archive.ubuntu.com",
+      "title": "Debian Packages install fails \u2014 apt-get cannot connect to azure.archive.ubuntu.com",
       "category": "Network",
       "signature_hash": "7d2e2ff59d37c6b4",
       "pr_number": "37393"
@@ -2373,7 +2373,7 @@
       "run_url": "https://github.com/openvinotoolkit/openvino/actions/runs/32245474844",
       "workflow_name": "Linux (Ubuntu 22.04, ARM64 cross-compilation, Python 3.11)",
       "timestamp": "2026-08-19T11:07:51Z",
-      "title": "ARM64 cross-compilation Docker build fails — BuildKit image missing from ACR",
+      "title": "ARM64 cross-compilation Docker build fails \u2014 BuildKit image missing from ACR",
       "category": "Infrastructure",
       "signature_hash": "1f32efab38b0f81c",
       "pr_number": "34437"
@@ -2494,7 +2494,7 @@
       "run_url": "https://github.com/openvinotoolkit/openvino/actions/runs/32939982809",
       "workflow_name": "Linux (Ubuntu 22.04, Python 3.11)",
       "timestamp": "2026-08-26T08:40:52Z",
-      "title": "GPU RoPE Tests fail — Intel proxy proxy-dmz.intel.com not resolvable when downloading HuggingFace models",
+      "title": "GPU RoPE Tests fail \u2014 Intel proxy proxy-dmz.intel.com not resolvable when downloading HuggingFace models",
       "category": "Network",
       "signature_hash": "4af26ac5e3256c5f",
       "pr_number": "37475"
@@ -2549,7 +2549,7 @@
       "run_url": "https://github.com/openvinotoolkit/openvino/actions/runs/33046110641",
       "workflow_name": "Linux (Ubuntu 24.04, Python 3.12)",
       "timestamp": "2026-08-27T09:43:45Z",
-      "title": "LLM accuracy GPU test fails — Qwen2-0.5B-Instruct-INT8 metric drop exceeds threshold",
+      "title": "LLM accuracy GPU test fails \u2014 Qwen2-0.5B-Instruct-INT8 metric drop exceeds threshold",
       "category": "Flaky Test",
       "signature_hash": "47caedf70a4041f8",
       "pr_number": "37611"
@@ -2780,7 +2780,7 @@
       "run_url": "https://github.com/openvinotoolkit/openvino/actions/runs/33488908765",
       "workflow_name": "Linux (Ubuntu 24.04, Python 3.12)",
       "timestamp": "2026-09-01T10:06:50Z",
-      "title": "LLM accuracy GPU test fails — Qwen2-0.5B-Instruct-INT8 metric drop exceeds threshold",
+      "title": "LLM accuracy GPU test fails \u2014 Qwen2-0.5B-Instruct-INT8 metric drop exceeds threshold",
       "category": "Flaky Test",
       "signature_hash": "47caedf70a4041f8",
       "pr_number": "37768"
@@ -2824,7 +2824,7 @@
       "run_url": "https://github.com/openvinotoolkit/openvino/actions/runs/33753760233",
       "workflow_name": "Linux (Ubuntu 24.04, Python 3.12)",
       "timestamp": "2026-09-03T13:13:23Z",
-      "title": "LLM accuracy GPU test fails — Qwen2-0.5B-Instruct-INT8 metric drop exceeds threshold",
+      "title": "LLM accuracy GPU test fails \u2014 Qwen2-0.5B-Instruct-INT8 metric drop exceeds threshold",
       "category": "Flaky Test",
       "signature_hash": "47caedf70a4041f8",
       "pr_number": "37799"
@@ -2978,7 +2978,7 @@
       "run_url": "https://github.com/openvinotoolkit/openvino/actions/runs/34450412645",
       "workflow_name": "Linux (Ubuntu 22.04, Python 3.11)",
       "timestamp": "2026-09-10T08:56:00Z",
-      "title": "iGPU RoPE Tests fail — runner exposes only CPU, no GPU device available",
+      "title": "iGPU RoPE Tests fail \u2014 runner exposes only CPU, no GPU device available",
       "category": "Infrastructure",
       "signature_hash": "d6f1d63540a711ef",
       "pr_number": "37983"
@@ -3022,7 +3022,7 @@
       "run_url": "https://github.com/openvinotoolkit/openvino/actions/runs/34549097886",
       "workflow_name": "iGPU Tests (func) / GPU",
       "timestamp": "2026-09-11T02:31:36Z",
-      "title": "iGPU func tests fail — runner exposes no OpenCL/GPU device (clinfo reports 0 platforms)",
+      "title": "iGPU func tests fail \u2014 runner exposes no OpenCL/GPU device (clinfo reports 0 platforms)",
       "category": "Infrastructure",
       "signature_hash": "bf326e8abc84a5b2",
       "pr_number": "37540"
@@ -3055,7 +3055,7 @@
       "run_url": "https://github.com/openvinotoolkit/openvino/actions/runs/34620952707",
       "workflow_name": "Linux (Ubuntu 24.04, Python 3.12)",
       "timestamp": "2026-09-11T17:43:20Z",
-      "title": "LLM accuracy GPU test fails — Qwen2-0.5B-Instruct-INT8 metric drop exceeds threshold",
+      "title": "LLM accuracy GPU test fails \u2014 Qwen2-0.5B-Instruct-INT8 metric drop exceeds threshold",
       "category": "Flaky Test",
       "signature_hash": "47caedf70a4041f8",
       "pr_number": "37178"
@@ -3110,7 +3110,7 @@
       "run_url": "https://github.com/openvinotoolkit/openvino/actions/runs/35043753992",
       "workflow_name": "Linux (Ubuntu 24.04, Python 3.12)",
       "timestamp": "2026-09-16T02:58:00Z",
-      "title": "LLM accuracy GPU test fails — Qwen2-0.5B-Instruct-INT8 metric drop exceeds threshold",
+      "title": "LLM accuracy GPU test fails \u2014 Qwen2-0.5B-Instruct-INT8 metric drop exceeds threshold",
       "category": "Flaky Test",
       "signature_hash": "47caedf70a4041f8",
       "pr_number": "37637"
@@ -3220,7 +3220,7 @@
       "run_url": "https://github.com/openvinotoolkit/openvino/actions/runs/35596482400",
       "workflow_name": "LLM accuracy iGPU tests",
       "timestamp": "2026-09-21T14:37:16Z",
-      "title": "LLM accuracy GPU test fails — Qwen2-0.5B-Instruct-INT8 metric drop exceeds threshold",
+      "title": "LLM accuracy GPU test fails \u2014 Qwen2-0.5B-Instruct-INT8 metric drop exceeds threshold",
       "category": "Flaky Test",
       "signature_hash": "47caedf70a4041f8",
       "pr_number": "38293"
@@ -5467,7 +5467,7 @@
       "investigation_id": "2026-12-01-05-25-00-000-46573230416",
       "run_id": "46573230416",
       "timestamp": "2026-12-01T05:25:00Z",
-      "title": "iGPU func tests abort — runner exposes no GPU device (clinfo reports 0 platforms)",
+      "title": "iGPU func tests abort \u2014 runner exposes no GPU device (clinfo reports 0 platforms)",
       "category": "Infrastructure",
       "signature_hash": "bf326e8abc84a5b2",
       "pr_number": "39905"
@@ -5478,7 +5478,7 @@
       "run_url": "https://github.com/openvinotoolkit/openvino/actions/runs/46589984303",
       "workflow_name": "Linux (Ubuntu 22.04, Python 3.11)",
       "timestamp": "2026-12-01T08:12:12Z",
-      "title": "iGPU func tests abort — runner exposes no GPU device (clinfo reports 0 platforms)",
+      "title": "iGPU func tests abort \u2014 runner exposes no GPU device (clinfo reports 0 platforms)",
       "category": "Infrastructure",
       "signature_hash": "bf326e8abc84a5b2",
       "pr_number": "40297"
@@ -7491,6 +7491,105 @@
       "category": "Code Issue",
       "signature_hash": "62b8f009eaaaa3ed",
       "pr_number": "41101"
+    },
+    {
+      "investigation_id": "2026-12-17-10-46-01-092-50021075946",
+      "run_id": "50021075946",
+      "run_url": "https://github.com/openvinotoolkit/openvino/actions/runs/50021075946",
+      "workflow_name": "Windows (VS 2022, Python 3.11, Debug)",
+      "timestamp": "2026-12-17T10:46:01Z",
+      "title": "Windows self-hosted runner job fails with no error logged; log stream stops mid-step and a step is left in_progress",
+      "category": "Infrastructure",
+      "signature_hash": "b78186403f39634d",
+      "pr_number": "41193"
+    },
+    {
+      "investigation_id": "2026-12-17-12-21-12-054-50018877757",
+      "run_id": "50018877757",
+      "run_url": "https://github.com/openvinotoolkit/openvino/actions/runs/50018877757",
+      "workflow_name": "Windows (VS 2022, Python 3.11, Release)",
+      "timestamp": "2026-12-17T12:21:12Z",
+      "title": "CachingTest LoadMultiWithConfig_race import_model call count mismatch on Windows",
+      "category": "Flaky Test",
+      "signature_hash": "43e136cf67333978",
+      "pr_number": "41101"
+    },
+    {
+      "investigation_id": "2026-12-17-14-57-08-376-50073464733",
+      "run_id": "50073464733",
+      "run_url": "https://github.com/openvinotoolkit/openvino/actions/runs/50073464733",
+      "workflow_name": "Clang-tidy static analysis (Ubuntu 24.04, Python 3.12, Clang-18, Clang-tidy-18)",
+      "timestamp": "2026-12-17T14:57:08Z",
+      "title": "GPU clang-tidy readability-function-size fails on TransformationsPipeline::apply",
+      "category": "Code Issue",
+      "signature_hash": "62b8f009eaaaa3ed",
+      "pr_number": "40406"
+    },
+    {
+      "investigation_id": "2026-12-17-15-26-09-391-50078658116",
+      "run_id": "50078658116",
+      "run_url": "https://github.com/openvinotoolkit/openvino/actions/runs/50078658116",
+      "workflow_name": "Clang-tidy static analysis (Ubuntu 24.04, Python 3.12, Clang-18, Clang-tidy-18)",
+      "timestamp": "2026-12-17T15:26:09Z",
+      "title": "GPU clang-tidy readability-function-size fails on TransformationsPipeline::apply",
+      "category": "Code Issue",
+      "signature_hash": "62b8f009eaaaa3ed",
+      "pr_number": "40413"
+    },
+    {
+      "investigation_id": "2026-12-17-16-19-02-026-50090806611",
+      "run_id": "50090806611",
+      "run_url": "https://github.com/openvinotoolkit/openvino/actions/runs/50090806611",
+      "workflow_name": "Clang-tidy static analysis (Ubuntu 24.04, Python 3.12, Clang-18, Clang-tidy-18)",
+      "timestamp": "2026-12-17T16:19:02Z",
+      "title": "GPU clang-tidy readability-function-size fails on TransformationsPipeline::apply",
+      "category": "Code Issue",
+      "signature_hash": "62b8f009eaaaa3ed",
+      "pr_number": "41071"
+    },
+    {
+      "investigation_id": "2026-12-17-17-03-51-155-50087432741",
+      "run_id": "50087432741",
+      "run_url": "https://github.com/openvinotoolkit/openvino/actions/runs/50087432741",
+      "workflow_name": "Windows (VS 2022, Python 3.11, Release)",
+      "timestamp": "2026-12-17T17:03:51Z",
+      "title": "NPU Models Tests fail downloading TF Hub Kaggle model - connection refused (WinError 10061)",
+      "category": "Network",
+      "signature_hash": "3e1b5f493929bf46",
+      "pr_number": "40413"
+    },
+    {
+      "investigation_id": "2026-12-17-17-54-26-564-50109992853",
+      "run_id": "50109992853",
+      "run_url": "https://github.com/openvinotoolkit/openvino/actions/runs/50109992853",
+      "workflow_name": "Clang-tidy static analysis (Ubuntu 24.04, Python 3.12, Clang-18, Clang-tidy-18)",
+      "timestamp": "2026-12-17T17:54:26Z",
+      "title": "GPU clang-tidy readability-function-size fails on TransformationsPipeline::apply",
+      "category": "Code Issue",
+      "signature_hash": "62b8f009eaaaa3ed",
+      "pr_number": "40605"
+    },
+    {
+      "investigation_id": "2026-12-17-21-46-04-230-50154074463",
+      "run_id": "50154074463",
+      "run_url": "https://github.com/openvinotoolkit/openvino/actions/runs/50154074463",
+      "workflow_name": "Linux ARM64 (Ubuntu 22.04, Python 3.11)",
+      "timestamp": "2026-12-17T21:46:04Z",
+      "title": "PyTorch Models tests fail: pip hash mismatch on downloaded torch wheel (RoPE Test)",
+      "category": "Network",
+      "signature_hash": "7dbc5073b882c6d3",
+      "pr_number": "41257"
+    },
+    {
+      "investigation_id": "2026-12-18-04-25-35-290-50214465183",
+      "run_id": "50214465183",
+      "run_url": "https://github.com/openvinotoolkit/openvino/actions/runs/50214465183",
+      "workflow_name": "Linux (Ubuntu 22.04, Python 3.11)",
+      "timestamp": "2026-12-18T04:25:35Z",
+      "title": "iGPU RoPE Tests checkout fails with curl 16 Error in the HTTP2 framing layer",
+      "category": "Network",
+      "signature_hash": "a34cf8b1555a33e4",
+      "pr_number": "41203"
     }
   ]
 }
