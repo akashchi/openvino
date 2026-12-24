@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "total": 714,
+  "total": 725,
   "entries": [
     {
       "investigation_id": "2026-06-11-19-02-43-000-27365701077",
@@ -7729,6 +7729,127 @@
       "category": "Flaky Test",
       "signature_hash": "87337b4668e88529",
       "pr_number": "41348"
+    },
+    {
+      "investigation_id": "2026-12-23-11-43-33-878-51306701879",
+      "run_id": "51306701879",
+      "run_url": "https://github.com/openvinotoolkit/openvino/actions/runs/51306701879",
+      "workflow_name": "Windows (VS 2022, Python 3.11, Release)",
+      "timestamp": "2026-12-23T11:43:33Z",
+      "title": "smoke/benchmark_app_sub_ms_console_output_only fails when average latency exceeds 1.0ms threshold",
+      "category": "Flaky Test",
+      "signature_hash": "888e75100389da06",
+      "pr_number": "41374"
+    },
+    {
+      "investigation_id": "2026-12-23-12-34-42-590-51319587491",
+      "run_id": "51319587491",
+      "run_url": "https://github.com/openvinotoolkit/openvino/actions/runs/51319587491",
+      "workflow_name": "Linux (Ubuntu 22.04, Python 3.11)",
+      "timestamp": "2026-12-23T12:34:42Z",
+      "title": "GGUF Hugging Face model download times out at hf-proxy (requests ReadTimeout, read timeout=10)",
+      "category": "Network",
+      "signature_hash": "fc3032f119de8ed6",
+      "pr_number": "41371"
+    },
+    {
+      "investigation_id": "2026-12-23-15-47-11-000-51352568151",
+      "run_id": "51352568151",
+      "run_url": "https://github.com/openvinotoolkit/openvino/actions/runs/51352568151",
+      "workflow_name": "Windows (VS 2022, Python 3.11, Release)",
+      "timestamp": "2026-12-23T15:47:11Z",
+      "title": "CachingTest LoadMultiWithConfig_race import_model call count mismatch on Windows",
+      "category": "Flaky Test",
+      "signature_hash": "43e136cf67333978",
+      "pr_number": "40495"
+    },
+    {
+      "investigation_id": "2026-12-23-17-44-59-262-51375454939",
+      "run_id": "51375454939",
+      "run_url": "https://github.com/openvinotoolkit/openvino/actions/runs/51375454939",
+      "workflow_name": "Windows (VS 2022, Python 3.11, Release)",
+      "timestamp": "2026-12-23T17:44:59Z",
+      "title": "SparsePA CPU InvalidInputs tests fail: invalid input accepted",
+      "category": "Code Issue",
+      "signature_hash": "775671ee3ec5e7e4",
+      "pr_number": "41127"
+    },
+    {
+      "investigation_id": "2026-12-24-00-24-01-109-51465958216",
+      "run_id": "51465958216",
+      "run_url": "https://github.com/openvinotoolkit/openvino/actions/runs/51465958216",
+      "workflow_name": "Linux (Ubuntu 22.04, Python 3.11)",
+      "timestamp": "2026-12-24T00:24:01Z",
+      "title": "Build job fails uploading compile_commands artifact - CreateArtifact ECONNREFUSED",
+      "category": "Network",
+      "signature_hash": "b6957c2b9e09de1c",
+      "pr_number": "37459"
+    },
+    {
+      "investigation_id": "2026-12-24-01-14-38-000-51465958134",
+      "run_id": "51465958134",
+      "run_url": "https://github.com/openvinotoolkit/openvino/actions/runs/51465958134",
+      "workflow_name": "Windows (VS 2022, Python 3.11, Release)",
+      "timestamp": "2026-12-24T01:14:38Z",
+      "title": "smoke_SparsePA_CPU_InvalidInputs tests fail: invalid input accepted",
+      "category": "Code Issue",
+      "signature_hash": "775671ee3ec5e7e4",
+      "pr_number": "37459"
+    },
+    {
+      "investigation_id": "2026-12-24-06-03-13-000-51507628072",
+      "run_id": "51507628072",
+      "run_url": "https://github.com/openvinotoolkit/openvino/actions/runs/51507628072",
+      "workflow_name": "Linux (Ubuntu 22.04, Python 3.11)",
+      "timestamp": "2026-12-24T06:03:13Z",
+      "title": "iGPU tests fail: Docker pull of ACR test image blocked by proxy URL filter",
+      "category": "Infrastructure",
+      "signature_hash": "77fe2ddb88ce5801",
+      "pr_number": "40961"
+    },
+    {
+      "investigation_id": "2026-12-24-06-22-17-000-51483076965",
+      "run_id": "51483076965",
+      "run_url": "https://github.com/openvinotoolkit/openvino/actions/runs/51483076965",
+      "workflow_name": "Linux (Ubuntu 24.04, Python 3.12)",
+      "timestamp": "2026-12-24T06:22:17Z",
+      "title": "iGPU tests fail: Docker pull of ACR test image blocked by proxy URL filter",
+      "category": "Infrastructure",
+      "signature_hash": "77fe2ddb88ce5801",
+      "pr_number": "41388"
+    },
+    {
+      "investigation_id": "2026-12-24-07-12-39-580-51521794781",
+      "run_id": "51521794781",
+      "run_url": "https://github.com/openvinotoolkit/openvino/actions/runs/51521794781",
+      "workflow_name": "Linux (Ubuntu 22.04, Python 3.11)",
+      "timestamp": "2026-12-24T07:12:39Z",
+      "title": "smoke_SparsePA_CPU_InvalidInputs tests fail: invalid input accepted",
+      "category": "Code Issue",
+      "signature_hash": "775671ee3ec5e7e4",
+      "pr_number": "40697"
+    },
+    {
+      "investigation_id": "2026-12-24-09-43-51-000-51532664062",
+      "run_id": "51532664062",
+      "run_url": "https://github.com/openvinotoolkit/openvino/actions/runs/51532664062",
+      "workflow_name": "Linux (Ubuntu 22.04, Python 3.11)",
+      "timestamp": "2026-12-24T09:43:51Z",
+      "title": "iGPU tests fail: Docker pull of ACR test image blocked by proxy URL filter",
+      "category": "Infrastructure",
+      "signature_hash": "77fe2ddb88ce5801",
+      "pr_number": "38520"
+    },
+    {
+      "investigation_id": "2026-12-24-10-10-49-638-51537201312",
+      "run_id": "51537201312",
+      "run_url": "https://github.com/openvinotoolkit/openvino/actions/runs/51537201312",
+      "workflow_name": "Linux (Ubuntu 22.04, Python 3.11)",
+      "timestamp": "2026-12-24T10:10:49Z",
+      "title": "iGPU tests fail: Docker pull of ACR test image blocked by proxy URL filter",
+      "category": "Infrastructure",
+      "signature_hash": "77fe2ddb88ce5801",
+      "pr_number": "41136"
     }
   ]
 }
