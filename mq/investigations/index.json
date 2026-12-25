@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "total": 725,
+  "total": 733,
   "entries": [
     {
       "investigation_id": "2026-06-11-19-02-43-000-27365701077",
@@ -7850,6 +7850,94 @@
       "category": "Infrastructure",
       "signature_hash": "77fe2ddb88ce5801",
       "pr_number": "41136"
+    },
+    {
+      "investigation_id": "2026-12-24-11-04-10-000-51556708676",
+      "run_id": "51556708676",
+      "run_url": "https://github.com/openvinotoolkit/openvino/actions/runs/51556708676",
+      "workflow_name": "Linux (Ubuntu 22.04, Python 3.11)",
+      "timestamp": "2026-12-24T11:04:10Z",
+      "title": "iGPU tests fail: Docker pull of ACR test image blocked by proxy URL filter",
+      "category": "Infrastructure",
+      "signature_hash": "77fe2ddb88ce5801",
+      "pr_number": "41282"
+    },
+    {
+      "investigation_id": "2026-12-24-11-27-25-154-51556704480",
+      "run_id": "51556704480",
+      "run_url": "https://github.com/openvinotoolkit/openvino/actions/runs/51556704480",
+      "workflow_name": "Windows (VS 2022, Python 3.11, Release)",
+      "timestamp": "2026-12-24T11:27:25Z",
+      "title": "TestKerasLSTM test_keras_lstm_flags_float32 numerical accuracy mismatch with dropout",
+      "category": "Flaky Test",
+      "signature_hash": "a284d27dfee44614",
+      "pr_number": "40043"
+    },
+    {
+      "investigation_id": "2026-12-24-11-57-36-000-51572169384",
+      "run_id": "51572169384",
+      "run_url": "https://github.com/openvinotoolkit/openvino/actions/runs/51572169384",
+      "workflow_name": "Linux (Ubuntu 22.04, ARM64 cross-compilation, Python 3.11)",
+      "timestamp": "2026-12-24T11:57:36Z",
+      "title": "CPU functional tests ARM64 worker process exits with code 127 outside of any test",
+      "category": "Infrastructure",
+      "signature_hash": "2260f2904133e5a7",
+      "pr_number": "41207"
+    },
+    {
+      "investigation_id": "2026-12-24-12-44-03-868-51572169466",
+      "run_id": "51572169466",
+      "run_url": "https://github.com/openvinotoolkit/openvino/actions/runs/51572169466",
+      "workflow_name": "Windows (VS 2022, Python 3.11, Release)",
+      "timestamp": "2026-12-24T12:44:03Z",
+      "title": "CPU functional tests worker crash (exit 3221225477) in parallel smoke run on Windows",
+      "category": "Code Issue",
+      "signature_hash": "23eb12a647ebe41e",
+      "pr_number": "41207"
+    },
+    {
+      "investigation_id": "2026-12-24-15-52-30-785-51602389962",
+      "run_id": "51602389962",
+      "run_url": "https://github.com/openvinotoolkit/openvino/actions/runs/51602389962",
+      "workflow_name": "Windows (VS 2022, Python 3.11, Release)",
+      "timestamp": "2026-12-24T15:52:30Z",
+      "title": "smoke/benchmark_app_sub_ms_console_output_only fails when average latency exceeds 1.0ms threshold",
+      "category": "Flaky Test",
+      "signature_hash": "888e75100389da06",
+      "pr_number": "39239"
+    },
+    {
+      "investigation_id": "2026-12-24-16-12-32-845-51603815430",
+      "run_id": "51603815430",
+      "run_url": "https://github.com/openvinotoolkit/openvino/actions/runs/51603815430",
+      "workflow_name": "Windows (VS 2022, Python 3.11, Release)",
+      "timestamp": "2026-12-24T16:12:32Z",
+      "title": "NPU Models Tests fail downloading TF Hub Kaggle model - connection refused (WinError 10061)",
+      "category": "Network",
+      "signature_hash": "3e1b5f493929bf46",
+      "pr_number": "41495"
+    },
+    {
+      "investigation_id": "2026-12-25-06-43-15-203-51736552583",
+      "run_id": "51736552583",
+      "run_url": "https://github.com/openvinotoolkit/openvino/actions/runs/51736552583",
+      "workflow_name": "Android",
+      "timestamp": "2026-12-25T06:43:15Z",
+      "title": "Android CXX tests fail in Set up Java 17 - Adoptium API offline (HTTP 403)",
+      "category": "External Service",
+      "signature_hash": "c65806ce0bb09ec5",
+      "pr_number": "39730"
+    },
+    {
+      "investigation_id": "2026-12-25-08-16-53-899-51736552583",
+      "run_id": "51736552583",
+      "run_url": "https://github.com/openvinotoolkit/openvino/actions/runs/51736552583",
+      "workflow_name": "Android",
+      "timestamp": "2026-12-25T08:16:53Z",
+      "title": "Android CXX tests fail in Set up Java 17 - Adoptium API offline (HTTP 403)",
+      "category": "External Service",
+      "signature_hash": "c65806ce0bb09ec5",
+      "pr_number": "39730"
     }
   ]
 }
