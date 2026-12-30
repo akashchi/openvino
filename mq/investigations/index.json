@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "total": 739,
+  "total": 749,
   "entries": [
     {
       "investigation_id": "2026-06-11-19-02-43-000-27365701077",
@@ -8004,6 +8004,116 @@
       "category": "Code Issue",
       "signature_hash": "a28c280606e71e28",
       "pr_number": "41445"
+    },
+    {
+      "investigation_id": "2026-12-29-18-05-29-479-52574320680",
+      "run_id": "52574320680",
+      "run_url": "https://github.com/openvinotoolkit/openvino/actions/runs/52574320680",
+      "workflow_name": "Linux (Ubuntu 22.04, ARM64 cross-compilation, Python 3.11)",
+      "timestamp": "2026-12-29T18:05:29Z",
+      "title": "CPU func tests crash with SIGSEGV (exit code -11) in smoke_MatrixNmsLayerTest_static on ARM64",
+      "category": "Flaky Test",
+      "signature_hash": "4a461bd1e9f8b8cf",
+      "pr_number": "40125"
+    },
+    {
+      "investigation_id": "2026-12-29-18-47-00-000-52574320876",
+      "run_id": "52574320876",
+      "run_url": "https://github.com/openvinotoolkit/openvino/actions/runs/52574320876",
+      "workflow_name": "Linux (Ubuntu 22.04, Python 3.11)",
+      "timestamp": "2026-12-29T18:47:00Z",
+      "title": "ONNX backend Attention local_window tests fail with XPASS(strict) after window attribute support",
+      "category": "Code Issue",
+      "signature_hash": "72106ca6f042ea40",
+      "pr_number": "40125"
+    },
+    {
+      "investigation_id": "2026-12-29-18-56-26-864-52574640756",
+      "run_id": "52574640756",
+      "run_url": "https://github.com/openvinotoolkit/openvino/actions/runs/52574640756",
+      "workflow_name": "Linux (Ubuntu 24.04, Python 3.12)",
+      "timestamp": "2026-12-29T18:56:26Z",
+      "title": "ONNX backend Attention local-window tests fail with XPASS(strict) on stale xfail markers",
+      "category": "Code Issue",
+      "signature_hash": "72106ca6f042ea40",
+      "pr_number": "40703"
+    },
+    {
+      "investigation_id": "2026-12-29-19-55-34-324-52584343557",
+      "run_id": "52584343557",
+      "run_url": "https://github.com/openvinotoolkit/openvino/actions/runs/52584343557",
+      "workflow_name": "Linux (Ubuntu 22.04, Python 3.11)",
+      "timestamp": "2026-12-29T19:55:34Z",
+      "title": "ONNX backend Attention local-window tests fail with XPASS(strict) on stale xfail markers",
+      "category": "Code Issue",
+      "signature_hash": "72106ca6f042ea40",
+      "pr_number": "40923"
+    },
+    {
+      "investigation_id": "2026-12-29-20-19-32-590-52588876225",
+      "run_id": "52588876225",
+      "run_url": "https://github.com/openvinotoolkit/openvino/actions/runs/52588876225",
+      "workflow_name": "Linux (Ubuntu 24.04, Python 3.12)",
+      "timestamp": "2026-12-29T20:19:32Z",
+      "title": "ONNX backend Attention local-window tests fail with XPASS(strict) on stale xfail markers",
+      "category": "Code Issue",
+      "signature_hash": "72106ca6f042ea40",
+      "pr_number": "40125"
+    },
+    {
+      "investigation_id": "2026-12-29-21-49-30-255-52607333884",
+      "run_id": "52607333884",
+      "run_url": "https://github.com/openvinotoolkit/openvino/actions/runs/52607333884",
+      "workflow_name": "Linux (Ubuntu 22.04, Python 3.11)",
+      "timestamp": "2026-12-29T21:49:30Z",
+      "title": "ONNX backend Attention local-window tests fail with XPASS(strict) on stale xfail markers",
+      "category": "Code Issue",
+      "signature_hash": "72106ca6f042ea40",
+      "pr_number": "40125"
+    },
+    {
+      "investigation_id": "2026-12-30-00-33-40-000-52621667882",
+      "run_id": "52621667882",
+      "run_url": "https://github.com/openvinotoolkit/openvino/actions/runs/52621667882",
+      "workflow_name": "Windows (VS 2022, Python 3.11, Release)",
+      "timestamp": "2026-12-30T00:33:40Z",
+      "title": "NPU Models Tests fail downloading TF/Keras/Kaggle model weights - DNS resolution failure (getaddrinfo failed)",
+      "category": "Network",
+      "signature_hash": "688d70acdbdfc8ce",
+      "pr_number": "39580"
+    },
+    {
+      "investigation_id": "2026-12-30-02-42-04-659-52655149083",
+      "run_id": "52655149083",
+      "run_url": "https://github.com/openvinotoolkit/openvino/actions/runs/52655149083",
+      "workflow_name": "Linux (Ubuntu 22.04, Python 3.11)",
+      "timestamp": "2026-12-30T02:42:04Z",
+      "title": "PyTorch Models tests fail: git clone of ALIKED GitHub repo aborted by GnuTLS recv error (RPC failed, early EOF)",
+      "category": "Network",
+      "signature_hash": "11195d7784997a2f",
+      "pr_number": "41500"
+    },
+    {
+      "investigation_id": "2026-12-30-03-04-45-822-52655148856",
+      "run_id": "52655148856",
+      "run_url": "https://github.com/openvinotoolkit/openvino/actions/runs/52655148856",
+      "workflow_name": "Windows (VS 2022, Python 3.11, Release)",
+      "timestamp": "2026-12-30T03:04:45Z",
+      "title": "smoke/benchmark_app_sub_ms_console_output_only fails when average latency exceeds 1.0ms threshold",
+      "category": "Flaky Test",
+      "signature_hash": "888e75100389da06",
+      "pr_number": "41500"
+    },
+    {
+      "investigation_id": "2026-12-30-10-49-28-745-52719320844",
+      "run_id": "52719320844",
+      "run_url": "https://github.com/openvinotoolkit/openvino/actions/runs/52719320844",
+      "workflow_name": "Windows (VS 2022, Python 3.11, Release)",
+      "timestamp": "2026-12-30T10:49:28Z",
+      "title": "CoreThreadingCpuMultiAppThreadSyncTest smoke_CpuExecNetworkMultiAppThreadSyncWithStreams gets 2 streams instead of 4 on Windows CPU func tests",
+      "category": "Code Issue",
+      "signature_hash": "df2a595ac3748d88",
+      "pr_number": "41509"
     }
   ]
 }
